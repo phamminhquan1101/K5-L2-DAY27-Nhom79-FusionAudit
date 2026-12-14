@@ -31,7 +31,7 @@ Tổng hợp quyết định theo đơn vị nhỏ nhất (chi tiết trong `ket
 - `sequence_02`: **Release** (0 cờ, xe đỗ 1,6–2,1 px, xe chạy 2,3–3,1 px trên cả ba camera).
 - `sequence_03` cam05 từ frame 0: **Rework**, đồng bộ lại timestamp (`PRC`/`SNS`) và kiểm lại f10–19; track 2 (f6–9, yaw lật 180° khi xe đứng yên): **Rework**, sửa hướng (`LBL`); track 4 và 6: **Rework**, sửa đổi ID (`LBL`). Lưu ý: hai track hoán đổi vị trí và kích thước từ f12 đến hết f19 (cờ chỉ báo f11–12 vì đó là bước nhảy), nên phải sửa cả đoạn f12–19.
 - `sequence_04` track 90 (f4–11, box ma, không có điểm LiDAR) và track 5 (l = 9,5 m, ngoài 3–6 m): **Hold**, xóa box ma và sửa kích thước rồi kiểm lại.
-- `sequence_05` cam01 từ frame 12: **Rework**, hiệu chuẩn lại ngoại tham số đến khi sai số góc dưới 0,5° (`SNS`); track 3 và 8 từ frame 15: **Rework**, sửa đổi ID (`LBL`); cam03 và cam05 khớp (xe đỗ `2,3 px` và `1,9 px`). Các dòng này cần khớp với `ket-qua/qc6.csv` và `ket-qua/decision.md` khi Tài bổ sung `sequence_05` vào hai tệp đó.
+- `sequence_05` cam01 từ frame 12: **Rework**, hiệu chuẩn lại ngoại tham số đến khi sai số góc dưới 0,5° (`SNS`). track 3 và 8 (f14–15): **Hold**, chờ mở 1 lượt CVAT xác nhận đổi ID rồi mới sửa (`LBL`). cam03 và cam05: **Hold** kèm điều kiện sửa track 3 và 8 (cam03 đỗ `2,3 px`, xe chạy `2,6 px`; cam05 đỗ `2,2 px`, xe chạy `2,1 px` — cả hai camera tự thân sạch).
 
 ## 5. Tổng hợp đóng góp và phần nâng cao (nếu có)
 

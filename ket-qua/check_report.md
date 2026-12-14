@@ -10,8 +10,8 @@
 | no_support | sequence_04 | 1 | 1 | 1 | 0 | 1/1 (100%) | track 90 f4–11: `< 10 pts` (box ma) |
 | yaw_flip | sequence_03 | 1 | 1 | 1 | 0 | 1/1 (100%) | track 2 f6–9: `heading jump > threshold` |
 | **Tổng (seq 01–04)** | **01–04** | **8** | **8** | **8** | **0** | **8/8 (100%)** | Toàn bộ 8 cờ đã xác nhận `checked=yes, correct=yes` |
-| calib_step (holdout) | sequence_05 | 1 | 0 | — | — | — | `cam01` f12–19: `0.75 deg` (f10–19 static 12.9 px, moving 11.6 px) |
-| implied_speed (holdout) | sequence_05 | 2 | 0 | — | — | — | track 3 (`95 m/s`) & track 8 (`91 m/s`) f14–15 (nghi ID swap) |
+| calib_step (holdout) | sequence_05 | 1 | 0 | — | — | — | `cam01` f12–19: `0.75 deg` (f12–19 xe đỗ 13,4 px n=48, xe chạy 12,4 px n=24; so với f0–9: 2,3 / 2,1 px) |
+| implied_speed (holdout) | sequence_05 | 2 | 0 | — | — | — | track 3 (`95 m/s`) & track 8 (`91 m/s`) f14–15 (nghi ID swap; track 3 x: 18,9→13,6 m, track 8: 14,3→18,9 m từ f15) |
 
 
 Sequence sạch (nếu có) và ngưỡng đã chỉnh vì nó: `sequence_02` có 0 cờ (static med `1.6–2.1 px`, moving med `2.3–3.1 px` trên cả 3 camera `cam01`, `cam03`, `cam05`); bộ ngưỡng trong `ket-qua/thresholds.yaml` giữ sạch không báo giả.
