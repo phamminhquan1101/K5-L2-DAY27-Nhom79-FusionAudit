@@ -1,0 +1,13 @@
+# Day 27 · ngưỡng của nhóm Nhom79. Mỗi dòng một lý do lấy từ track_health_0N.csv và phân bố 4 sequence.
+calib_deg: 0.5          # tiêu chí lô, không đổi
+calib_min_frames: 3     # lý do: lệch calibration là bước nhảy rồi giữ nên cần ≥3 frame liên tiếp; seq01 cam03 vượt 0,5° ở 12 frame liên tục (1,06°), còn 11 camera khác không có frame nào vượt (max 0,38°), nên 3 frame loại nhiễu 1 frame mà vẫn bắt được đoạn lỗi
+moving_px: 6.0          # lý do: chênh lệch trung vị xe chạy trừ xe đỗ ở 11/12 camera×seq có max 1,5–4,5 px (p90 ≤ 3,1); seq03 cam05 là ngoại lệ 13,8 px (frame 0–9 liên tục 6,3–13,8). Ngưỡng 6 nằm giữa 4,5 và 6,3, tách đuôi mà không sát nhiễu
+moving_speed_ms: 1.0    # lý do: 6 xe đỗ mỗi seq có tốc độ ước lượng 0,36–0,75 m/s (nhiễu vị trí), xe chạy 6,8–13,4 m/s; 1,0 nằm trong khoảng trống giữa hai nhóm
+size_cv: 0.05           # lý do: 38/41 track có thay đổi kích thước 0 so với 3 frame đầu; track 3 seq01 đổi 25% (size_cv 0,1111) là lỗi thật; seq03 track 4 và 6 chỉ 4,2–4,4% (size_cv 0,021) dưới ngưỡng 2×0,05=10%, coi là nhiễu
+yaw_jump_deg: 120       # lý do: 40/41 track có max_yaw_jump 0°, chỉ seq03 track 2 nhảy 180° (lật hướng); 120 nằm giữa 0 và 180, giữ mặc định vì không có giá trị trung gian
+v_max_car_ms: 50        # lý do: xe thật tối đa 14,1 m/s (seq01 track 10); seq03 track 4 và 6 có 84,4 m/s (nhảy đổi ID/sai vị trí). 50 nằm giữa 14 và 84
+no_support_frames: 3    # lý do: box thật có 336–375 điểm LiDAR/box (p5=353); duy nhất seq04 track 90 có 0 điểm ở frame 4–11 (8 frame liên tục, box ma). 3 frame liên tiếp đủ loại nhiễu mà vẫn bắt đoạn ma
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support]
