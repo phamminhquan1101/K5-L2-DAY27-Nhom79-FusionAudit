@@ -1,0 +1,15 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,4,7,cam03,P2,calib_step: đối chứng trước bước nhảy,"Cuboid track 7 trùng khung detection (2,2 px); cam03 chưa lệch"
+sequence_01,12,7,cam03,P2,"calib_step: cờ cam03 f8-19 (1,10°)","Cuboid track 7 lệch sang trái ~20 px so với xe; các cuboid khác trên cùng camera lệch cùng chiều (21,5 px) nên là lệch calibration"
+sequence_01,5,3,cam05,P2,size_drift: đối chứng trước khi kích thước đổi,Cuboid track 3 khớp xe và khung detection
+sequence_01,15,3,cam05,P2,size_drift: cờ track 3 f10-19 (25%),"Cuboid track 3 lớn hơn xe, tràn ra hai bên khung detection; kích thước nhãn sai"
+sequence_02,5,8,cam03,P2,sequence sạch (0 cờ): kiểm không bỏ sót,"Cuboid track 8 khớp xe và khung detection (0,9 px); không thấy lỗi"
+sequence_02,12,10,cam05,P2,"sequence sạch: điểm lệch lớn nhất (8,7 px), kiểm ngưỡng có quá lỏng không",Cuboid track 10 vẫn khớp xe và khung detection; không thấy lỗi
+sequence_03,4,10,cam05,P2,"moving_only: cờ cam05 f0-9, xe chạy lệch","Cuboid xe chạy track 10 lệch sang phải so với xe trong ảnh (108 px); xe chạy lệch còn xe đỗ không lệch nên là lệch đồng bộ, không phải calibration"
+sequence_03,4,1,cam05,P2,moving_only: xe đỗ cùng camera để tách đồng bộ khỏi calibration,"Cuboid xe đỗ track 1 khớp xe (6,0 px) nên cam05 không lệch calibration; chỉ xe chạy lệch"
+sequence_03,5,2,cam01,P2,yaw_flip: đối chứng trước khi lật hướng,"Cuboid track 2 khớp xe; labels.json yaw = -3,14"
+sequence_03,7,2,cam01,P2,yaw_flip: cờ track 2 f6-9,"Cuboid vẫn khớp xe (hộp 3D đối xứng 180° nên ảnh không phân biệt được); labels.json yaw đổi -3,14 -> 0 ở f6-9 trong khi xe đứng yên (x,y không đổi), heading bị lật"
+sequence_03,11,4,cam03,P2,implied_speed: cờ track 4 f11-12 (84 m/s),"f11 cuboid khớp xe; labels.json: track 4 nhảy x 23,03 -> 31,48 giữa f11 và f12 kèm đổi kích thước, track 6 nhảy ngược lại: hai track đổi ID"
+sequence_03,11,6,cam03,P2,implied_speed: cờ track 6 f11-12 (nghi đổi ID),"f11 cuboid khớp xe; từ f12 track 6 nhận vị trí và kích thước của track 4 (31,54 -> 23,09): đổi ID giữa track 4 và 6"
+sequence_04,10,5,cam01,P2,"size_plausible: l=9,50 m","Cuboid track 5 không khớp hình xe (xe thật khoảng 4,5 m, cuboid dài 9,5 m, ngoài khoảng 3-6 m); nhãn kích thước sai"
+sequence_04,6,90,cam01,P2,no_support: box ma f4-11,"Cuboid track 90 nằm trên mặt đường trống, không có xe và không có khung detection nào; box ma"
