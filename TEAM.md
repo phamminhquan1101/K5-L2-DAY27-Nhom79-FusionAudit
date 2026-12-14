@@ -21,9 +21,9 @@ Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: 1 (đứng bên đường, tốc độ ~0,6 m/s, tại x≈9,9 m, y≈−5,9 m). Các track 2–6 cũng là xe đỗ.
+- Xe chạy track: 7 (giữa đường, ~13 m/s, tại x≈25,5 m, y≈−1,8 m). Các track 8–10 cũng là xe chạy.
+- Nhân chứng đang bất đồng (nếu có): không. Ở frame 0 của sequence 01, CVAT 2.74.1 hiện đủ point cloud và 10 cuboid, có đủ ảnh cam01, cam03, cam05, và các hộp ôm đúng cụm điểm LiDAR. Lượt mở làm quen, không tính vào quỹ 30 lượt.
 
 ## Cá nhân
 
