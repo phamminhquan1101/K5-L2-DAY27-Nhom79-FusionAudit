@@ -11,3 +11,6 @@ sequence_03,cam05,none,co,1,0,PRC,Rework,Đồng bộ lại timestamp cam05 từ
 sequence_04,cam01,none,khong,0,0,MDL,Hold,Camera sạch (static 2.6 px; moving 2.1 px); cần xóa box ma track 90 (<10 pts f4–11) và sửa kích thước track 5 (l=9.50m f0–19)
 sequence_04,cam03,none,khong,0,0,MDL,Hold,Camera sạch (static 1.8 px; moving 2.9 px); cần xóa box ma track 90 (<10 pts f4–11) và sửa kích thước track 5 (l=9.50m f0–19)
 sequence_04,cam05,none,khong,0,0,MDL,Hold,Camera sạch (static 3.1 px; moving 2.3 px); cần xóa box ma track 90 (<10 pts f4–11) và sửa kích thước track 5 (l=9.50m f0–19)
+sequence_05,cam01,12,khong,1,0,SNS,Rework,Hiệu chuẩn lại cam01 từ frame 12–19 (calib_step 0.75 deg; f10–19 static 12.9 px vs moving 11.6 px) và kiểm lại ID swap track 3/8 (f14–15)
+sequence_05,cam03,none,khong,0,0,LBL,Hold,Camera sạch (static 2.3 px; moving 2.6 px); giữ để sửa track 3 (95 m/s) và track 8 (91 m/s) tại f14–15
+sequence_05,cam05,none,khong,0,0,LBL,Hold,Camera sạch (static 2.2 px; moving 2.1 px); giữ để sửa track 3 (95 m/s) và track 8 (91 m/s) tại f14–15
