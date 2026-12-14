@@ -2,25 +2,22 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
-- Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Tên nhóm (mã nhóm): Nhom79
+- Lớp / Level: L2
+- Nhánh thực hiện: A
+- Repo nhóm: `K5-L2-DAY27-Nhom79-FusionAudit`
 
 ## Thành viên
 
-Điền đầy đủ thành viên (4–5 người). Dùng cột `Bí danh` (`P1` … `P5`) khi ghi cột `reviewer` trong `ket-qua/audit_log.csv`.
+Nhóm 3 người. Dùng cột `Bí danh` (`P1` … `P3`) khi ghi cột `reviewer` trong `ket-qua/audit_log.csv`. Các vai của đề được gộp lại: Điều phối kiêm Trưởng guideline, Người chạy lệnh kiêm Trưởng nhật ký.
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-|   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+|   1 | Phạm Minh Quân | 2A202603307 | phamminhquan11012003@gmail.com | P1 | Trưởng guideline kiêm Điều phối (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố, giữ giờ, 5 slide) |
+|   2 | Dương Mạnh Huy | 2A202603301 | manhhuy2104@gmail.com | P2 | Người chạy lệnh kiêm Trưởng nhật ký (`labkit`, `fusion_checks_l2.py`, giữ tên tệp; duy nhất ghi `audit_log.csv`, giữ quỹ 30 lượt) |
+|   3 | Nguyễn Chí Tài | 2A202603223 | 26ai.tainc@vinuni.edu.vn | P3 | Trưởng QC (`qc6.csv`, `check_report.md`, kiểm mỗi nhận định có một con số) |
 
-*(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
-
-Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
+Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Phân công: sequence_01 và 04 trên máy Quân, sequence_02 trên máy Huy, sequence_03 trên máy Tài. Huy là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
@@ -36,4 +33,8 @@ Mỗi thành viên tạo một báo cáo riêng trong `report/team/` theo dạng
 report/team/MSSV_HoTen.md
 ```
 
-Ví dụ: `report/team/2A20260001_NguyenVanAn.md`.
+Ba báo cáo của nhóm:
+
+- `report/team/2A202603307_PhamMinhQuan.md`
+- `report/team/2A202603301_DuongManhHuy.md`
+- `report/team/2A202603223_NguyenChiTai.md`
